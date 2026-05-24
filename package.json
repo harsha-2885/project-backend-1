@@ -1,0 +1,19 @@
+{
+  "name": "udemy-backend-1",
+  "version": "1.0.0",
+  "description": "cheppanu brother",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "udemy",
+    "pooku",
+    "modda"
+  ],
+  "author": "Harsha",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}
